@@ -32,13 +32,19 @@ dotnet test tests\GovernorsHandleIssues.Tests\GovernorsHandleIssues.Tests.csproj
 | `SubModule.cs` | Mod entry point — applies Harmony patches on load, registers `GovernorsHandleIssuesBehavior` on campaign start |
 | `GovernorsHandleIssuesBehavior.cs` | `CampaignBehaviorBase` — listens for `DailyTickSettlementEvent`, finds active issues, resolves them using garrison troops |
 
+## Reference Material
+
+- The downloaded original mod is available under `downloaded_mod/Modules/Governors Handle Issues/` and should be treated as the reference implementation when behavior is unclear.
+- The original assembly can be decompiled locally with ILSpy; the current decompiled snapshot lives at `.tools/decompiled-original/GovernorsHandleIssues.decompiled.cs`.
+- Use the original `SubModule.xml` and DLL behavior to verify assumptions before changing issue-resolution logic, module metadata, or deployment behavior.
+
 ### Key Design Decisions
 
 - **CampaignBehaviorBase pattern:** `GovernorsHandleIssuesBehavior` is registered via `CampaignGameStarter.AddBehavior()` in `OnGameStart`, not through Harmony patches. This is the standard Bannerlord API for reacting to campaign events.
 - **DailyTickSettlementEvent:** Issue resolution is triggered once per day per settlement. The `OnDailyTickSettlement` callback processes each eligible settlement independently.
 - **Eligibility guard chain:** `IsEligibleSettlement` checks: settlement is not null → owned by `Clan.PlayerClan` → is a town or castle → has a governor assigned via `settlement.Town.Governor`.
 - **Issue filtering:** `FindIssuesForSettlement` scans `Campaign.Current.IssueManager.Issues` and matches issues whose `IssueSettlement` belongs to the town/castle or any of its `BoundVillages`. Issues already being solved (`IsSolvingWithQuest`, `IsSolvingWithAlternative`) or not ongoing (`IsOngoingWithoutQuest == false`) are skipped.
-- **AI lord completion:** Issues are resolved via `issue.CompleteIssueWithAiLord(governor)`, using the public API designed for AI-driven resolution rather than reflection or protected methods.
+- **Legacy completion path:** The downloaded original mod does not use `CompleteIssueWithAiLord` for its core flow. It clears issues through the legacy cancel path, applies cooldown data, and layers quest consequences on top of that.
 - **Garrison casualty system:** `ApplyGarrisonCasualties` iterates the roster in reverse (lowest-tier first). Tier 4+ troops are wounded (`AddToCountsAtIndex` with woundedCountChange), lower-tier troops are killed (negative countChange with `removeDepleted: true`). Always leaves at least 1 troop alive.
 - **Configurable constants:** `MinGarrisonForResolution` (10), `BaseTroopCost` (3), `BaseGoldReward` (200), `BaseXpReward` (50) are `internal const` fields for easy adjustment and test access.
 - **No persistent state:** `SyncData` is a no-op — the behavior has no save/load data.

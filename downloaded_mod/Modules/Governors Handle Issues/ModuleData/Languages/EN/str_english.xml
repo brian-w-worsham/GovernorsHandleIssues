@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="English" />
+  </tags>
+  <strings>
+	<string id="GHIqXB72vzBu" text="{GOVERNOR} is currently unable to resolve {QUEST_NAME} for {NOTABLE_NAME} in {PLACE_NAME} because the settlement is under siege." />
+	<string id="GHItxurJeNzG" text="{GOVERNOR} is currently unable to resolve {QUEST_NAME} for {NOTABLE_NAME} in {PLACE_NAME} because the village is being raided." />
+	<string id="GHItZFukPZRB" text="{GOVERNOR} requests your help with {QUEST_NAME} for {NOTABLE_NAME} in {PLACE_NAME} because it requires your personal attention." />
+	<string id="GHImPQyIAmzX" text="{GOVERNOR} could not resolve {QUEST_NAME} for {NOTABLE_NAME} in {PLACE_NAME} because they lack the required skill(s)." />
+	<string id="GHIrKbsl00c6" text="{GOVERNOR} could not resolve {QUEST_NAME} for {NOTABLE_NAME} in {PLACE_NAME} because there are not enough troops in the garrison. (Have {TROOPS}; Need {NEEDED_TROOPS})" />
+    <string id="GHI58QIAZ8fp" text="{GOVERNOR} has {?SUCCEEDED}resolved{?}failed to resolve{\?} {QUEST_NAME} for {NOTABLE_NAME} in {PLACE_NAME}.{?CASUALTIES} Out of the {TOTAL_TROOPS} they dispatched,{?}{\?} {SURVIVORS} garrison troops came back safe and sound. {?WOUNDED}{WOUNDED_COUNT} troops were wounded during the mission.{?}{\?}" />      
+    <string id="GHIgE5wq5k0L" text="Success chance for quest was {SUCCESS}%." />
+	<string id="GHIxupEQh3AF" text="{GOVERNOR} settled {QUEST_NAME} for {NOTABLE_NAME} in {PLACE_NAME}." /> 
+	<string id="GHIu6Fagiibl" text="{GOVERNOR} settled issues in {PLACE_NAME}." /> 
+	<string id="GHIUeMIrohy9" text="General Settings" /> 
+	<string id="GHIdAFDIGyUg" text="Log Handled Issues to Chat" /> 
+	<string id="GHIwQcXz9OMZ" text="Displays a text log of resolved issues in the chat box." /> 
+	<string id="GHIu479VJcyI" text="Auto Resolve Accepted Quests" /> 
+	<string id="GHIuH3h5b1sU" text="Governors will resolve quests even if you've accepted them." /> 
+	<string id="GHIzGRrUupd8" text="AI Clan Governors Handle Issues" /> 
+	<string id="GHIpUpFzMN0l" text="All the settings enabled/disabled here will apply to the AI as well. No issues will be resolved for the AI until the player owns at least one settlement." /> 
+	<string id="GHI2JjOX08wI" text="Debug Mode" /> 
+	<string id="GHIHYi41UEnF" text="Logs exceptions and such." /> 
+	<string id="GHI5QP2RLzPJ" text="Quest Resolution Mode" /> 
+	<string id="GHImdRGfdvFj" text="Notifications" /> 
+	<string id="GHIGFA2IlBo0" text="Trait XP" /> 
+	<string id="GHI3iLmG2XPs" text="Enables quest rewards in addition to auto resolving quests." /> 
+	<string id="GHI1pyFWwGZR" text="Governor Skill Check" /> 
+	<string id="GHIr4tLFUhJn" text="Require governors to pass the quest's skill check. Same as the 'send troops' skill check requirements when manually accepting the quest." /> 
+	<string id="GHI4ffYUrKEq" text="Quests Can Fail" /> 
+	<string id="GHIiZX7n2BYI" text="Quests initiated by governors to solve issues can fail. The failure chance is the same as the 'send troops' failure chance. It scales down with the relevant governor skills for the issue." /> 
+	<string id="GHIcxsjMfspO" text="Troops Can Be Killed" /> 
+	<string id="GHI30miU3Hwy" text="Your garrison troops can be killed on missions, even if they succeed." /> 
+	<string id="GHIDJSDN7P6B" text="Governors Gain XP" /> 
+	<string id="GHIDEqrred0D" text="Governors gain experience from successful missions or constructions. One of the quest's required skills will be chosen to increase, or Charm if there are no requirements." /> 
+	<string id="GHIGx5MU8sMp" text="Troops Gain XP" /> 
+	<string id="GHIcTkPHTXRW" text="Your garrison troops gain experience from successful missions." /> 
+	<string id="GHIvXEA4CFfM" text="Success Rewards" /> 
+	<string id="GHIqK0M3jy8Q" text="Rewards involve relation gains, notable power gains/losses, settlement prosperity, additional quest-specific skillups, renown gains, and goods." /> 
+	<string id="GHIRck8dwJnq" text="Failure Consequences" /> 
+	<string id="GHIfPWwEpY2q" text="Consequences of failure are usually a penalty to whatever you would have been rewarded." /> 
+	<string id="GHIgJx1Xh3Bv" text="Auto Resolve Issues That Cannot Be Solved By Companions" /> 
+	<string id="GHI9IssGwMMP" text="If a quest has no companion resolution option, this enables auto resolving the quest in legacy mode (no rewards/consequences)." /> 
+	<string id="GHI71ITDpfOn" text="Auto Resolve Disabled Issue Types" /> 
+	<string id="GHIgCG1X34SC" text="Auto resolves issue types that are disabled in the section below in legacy mode (no rewards/consequences)." /> 
+	<string id="GHIbcNlkUmhJ" text="Gold Rewards" /> 
+	<string id="GHIDXHQUxlVG" text="Difficulty Scaling" /> 
+	<string id="GHIhmENhU2un" text="Relation Rewards" /> 
+	<string id="GHIsHK8a1F6M" text="Percentage of normal relation to award for governor quest completion. Note: this scaling is applied before any bonuses you might get from traits." /> 
+	<string id="GHIG2pIBXMaA" text="Renown Rewards" /> 
+	<string id="GHIil8Cu134V" text="Percentage of normal renown to award for governor quest completion." /> 
+	<string id="GHI3BHKZKiZU" text="Mission Casualties" /> 
+	<string id="GHI9WrjPBqgq" text="Percentage of normal casualties during missions." /> 
+	<string id="GHI3pQUGjAil" text="Required Governor Skills" /> 
+	<string id="GHIRSPmstMc1" text="If the governor skill check is enabled, use this to scale down the minimum required skills." /> 
+	<string id="GHIpT79tUD53" text="Destroy Hideouts" /> 
+	<string id="GHI8JUMwZrxA" text="Remove hideouts upon successfully completing quests that involve destroying hideouts." /> 
+	<string id="GHI0YLQYFHLG" text="Percentage of normal reward gold to award for governor quest completion." /> 
+	<string id="GHILAccWe5MI" text="Issue Generation" /> 
+	<string id="GHIAnp4g5fcv" text="Issue Cooldown" /> 
+	<string id="GHICXddKOHEv" text="Minimum number of days to wait before generating the same issue for the same notable again." /> 
+	<string id="GHIKyyuW228J" text="0 Days" /> 
+	<string id="GHIWPIJC1J4s" text="Issue Generation Frequency" /> 
+	<string id="GHIjyh5Z9aMT" text="Since your governor resolves issues quickly, the game keeps churning them out pretty fast. It's a bit excessive, so this setting turns it down. If you want the game to keep generating issues at normal speed, set this to 100%. Only affects settlements where governors are resolving issues." /> 
+	<string id="GHIdUh1RP2Gv" text="Notification Frequency" /> 
+	<string id="GHInyWe06a5K" text="How often you will be notified when governors need help with a quest for some reason." /> 
+	<string id="GHIp7XtVivMp" text="Gold Notifications" /> 
+	<string id="GHIxdzeucQPR" text="Relation Change Notifications" /> 
+	<string id="GHIxsABlmbFD" text="Display notifications for relationship changes with notables." /> 
+	<string id="GHIcv9nKbfHS" text="Renown Notifications" /> 
+	<string id="GHIeA4BEJfOm" text="Display notifications for renown gain." /> 
+	<string id="GHIuVjN7o09D" text="Whether or not to display the notification for getting quest reward gold. You'll get the gold either way." /> 
+	<string id="GHIwC8HCBkSm" text="Show Success Chance" /> 
+	<string id="GHI03jc6oIWt" text="Display the success chance for quests." /> 
+	<string id="GHIj7Dcf1bOp" text="Enable Trait XP Gain" /> 
+	<string id="GHIG4KuhfdiD" text="Allow trait XP to be awarded for quests completed by your governor." /> 
+	<string id="GHI1pogdf6jp" text="Grant Trait XP To Player" /> 
+	<string id="GHIvPAe9NKfn" text="Instead of granting the trait XP to governor, grant it to player hero." /> 
+	<string id="GHIHbzsBXDe1" text="Mercy Patch" /> 
+	<string id="GHIwkURvakkC" text="The quest 'Landlord Needs Access To Village Commons' gives -20 Mercy on success. There is no quest that grants positive Mercy, so over time you lose Mercy by doing quests. This patches the issue. Only affects quest if completed by your governor." />
+	<string id="GHIRr7ysgTpW" text="Enable or Disable Issue Types" /> 
+	<string id="GHIpOmZYyBEw" text="Enable or disable auto resolution." /> 
+	<string id="GHIq6ixaP5Rg" text="Artisan Cant Sell Products At A Fair Price" /> 
+	<string id="GHIWSBCr84ED" text="Overpriced Raw Materials" /> 
+	<string id="GHIPcpSKWxCO" text="Betting Fraud" /> 
+	<string id="GHIUrmBVvAz3" text="Captured By Bounty Hunters" /> 
+	<string id="GHIGHgmQnML9" text="Caravan Ambush" /> 
+	<string id="GHI49ciDdcL7" text="Escort Merchant Caravan" /> 
+	<string id="GHIZUmxsoOFY" text="Extortion By Deserters" /> 
+	<string id="GHIWu05SJNPb" text="Gang Leader Needs Recruits" /> 
+	<string id="GHI4qOEPxplY" text="Gang Leader Needs To Offload Stolen Goods" /> 
+	<string id="GHIkcjNNaHoL" text="Gang Leader Needs Weapons" /> 
+	<string id="GHIEibMN2q8c" text="Headman Needs Grain Seeds" /> 
+	<string id="GHIOdn2xQzZj" text="Headman Needs To Deliver A Herd" /> 
+	<string id="GHIPyjSMzoSE" text="Village Needs Draught Animals" /> 
+	<string id="GHI8mwNdnoov" text="Company Of Trouble" /> 
+	<string id="GHIbMZaTqmNh" text="Landlord Needs Access To Village Commons" /> 
+	<string id="GHINmN8W2Xa1" text="Landlord Needs Manual Laborers" /> 
+	<string id="GHIK89cuc3iS" text="The Art Of The Trade" /> 
+	<string id="GHIIXdSaj12A" text="Train troops for Notable" /> 
+	<string id="GHIMu1uNcFsu" text="Army Of Poachers" /> 
+	<string id="GHIF5aN52deg" text="Needs Help With Brigands" /> 
+	<string id="GHIEqLMw2KrD" text="Nearby Bandit Base" /> 
+	<string id="GHIS9fwEXGsj" text="Village Needs Tools" /> 
+	<string id="GHIYvfGyckFS" text="Family Feud" /> 
+	<string id="GHIDrM1dOUtz" text="Notable Wants Daughter Found" /> 
+	<string id="GHIpQESyMCGg" text="Rival Gang Moving In" /> 
+	<string id="GHIOyEmgGOLL" text="Inn And Out" /> 
+	<string id="GHI9RkfnmYId" text="The Spy Among Us" /> 
+	<string id="GHIm28IEXbOk" text="Snare The Wealthy" />
+	<string id="GHIHpAtnMLuf" text="Village Needs Crafting Materials" />
+	<string id="GHI5bpHA7BLS" text="You {?GAINLOSS}gained{?}have lost{\?} {VALUE} xp of {TRAIT} trait. ({OLD} -> {NEW})" />
+	<string id="GHIUz2Vc1sq5" text="{GOVERNOR} of the {CLAN} {?GAINLOSS}gained{?}has lost{\\?} {VALUE} xp of {TRAIT} trait. ({OLD} -> {NEW})" />
+	<string id="GHIZFpSHMBwe" text="Trait XP Notifications" />
+	<string id="GHIcVHxuUBf4" text="Display notifications for trait XP gain." />
+	<string id="GHI7wlppwvGp" text="Trait XP Rewards" />
+	<string id="GHIjParhXtfv" text="Percentage of normal trait XP award for quest completion." />
+	<string id="GHItLdq5CMbO" text="Block Negative Trait XP" />
+	<string id="GHI5ERH9AAjv" text="Negative trait XP will be blocked if enabled. (Trait XP won't change." />
+	<string id="GHIVvQzYntHq" text="You are prevented to lose {VALUE} xp of {TRAIT} trait." />
+	<string id="GHIcoP7xnKfR" text="{GOVERNOR} of the {CLAN} is prevented to lose {VALUE} xp of {TRAIT} trait." />
+	<string id="GHIOue5FjUIl" text="{GOVERNOR} of the {CLAN} {?UPDOWN}gained{?}has lost{\} a trait level of {TRAIT} trait. ({OLD1} -> {NEW1})" />
+	<string id="GHIRlPesRPMM" text="Succesfully destroyed a hideout{?PARTIES} and {COUNT} bandit {?PLURAL}parties{?}party{\\?}{?}{\\?} during {ISSUE}{?ISVILLAGE}{?} Near {SETTLEMENT}{\\?}." />
+	<string id="GHIkJmliP3sz" text="{GOLD2}{GOLD_ICON} added to {SETTLEMENT}." />
+	<string id="GHI4YK0q6PCL" text="{GOLD}{GOLD_ICON} transferred to {SETTLEMENT}{.o} reserve." />
+	<string id="GHIU83w9DHdv" text="{GOLD}{GOLD_ICON} transferred to {SETTLEMENT}{.o} reserve upon new governor assigned." />
+	<string id="GHIKcYluJuhF" text="{COUNT} bandit{?PLURAL}s{?}{\?} has been taken prisoner by {PARTY}." />
+	<string id="GHI10lo1YoQN" text="{GOV} freed {SURVIVOR} from captivity and {?MALEFEMALE}his{?}her{\?} relation is increased by {RELATION} with {SURVIVOR}." />
+	<string id="GHIwZTAeL34L" text="{SURVIVOR} has been taken prisoner by {GOV} and sent to {TOWN}." />
+	<string id="GHIXAj6EpYMz" text="Governor changed in {SETTLEMENT}. ({OLDGOV} -> {NEWGOV})" />
+	<string id="GHIcpWamS8uw" text="New governor assigned in {SETTLEMENT}. ({NEWGOV})" />
+	<string id="GHI50gPtnnwn" text="Governor resigned in {SETTLEMENT}. ({OLDGOV})" />
+	<string id="GHIJ1tNz75YJ" text="- Managing building projects." />
+	<string id="GHIpWCWors5M" text="{BUILDING}{.o} level increased to {LEVEL} in {SETTLEMENT}." />
+	<string id="GHIrhulSKatb" text="All building levels are max in {SETTLEMENT}." />
+	<string id="GHIZkr7ugpBc" text="{NAME} queued in {SETTLEMENT} by {GOV}. Cost: {COST}{GOLD_ICON}" />
+	<string id="GHIqlExnAON7" text="Handle Constructions" />
+	<string id="GHIrjtYw1cj1" text="Enable this to allow governors to handle constructions in Towns." />
+	<string id="GHIvHB1OYQdj" text="Apply For AI" />
+	<string id="GHIXRiMuPh1C" text="Enables handle constructions behavior for AI clan settlements." />
+	<string id="GHIiqPDj2YGq" text="Daily Chance" />
+	<string id="GHIfUjg3h2Xi" text="Daily chance of governors to enqueue constructions." />
+	<string id="GHInZyyUaCwv" text="On Governor Change Chance" />
+	<string id="GHIxN7SKqY3y" text="Chance of enqueue constructions upon governor change action." />
+	<string id="GHIris2xk5b9" text="On Building Leveled Up Chance" />
+	<string id="GHIf7D9CtPHZ" text="Chance of enqueue constructions upon a building leveled up." />
+	<string id="GHIpEgZ2PaXZ" text="Add Gold To Reserves" />
+	<string id="GHIE2vLttKkt" text="If enabled, clan leaders can add gold to town/castle reserves." />
+	<string id="GHIY3YUzWtI3" text="Base Gold Amount" />
+	<string id="GHIMj4IBzaJp" text="Base amount of gold to be added to the reserve by clan leaders. (Gold amount is also depends on clan tier)" />
+	<string id="GHIU90Ulahxq" text="Weekly Chance" />
+	<string id="GHIP3PG8lO6j" text="Weekly chance of gold addition to reserves." />
+	<string id="GHIFTvL31C2v" text="Chance of gold addition to reserves upon governor change action." />
+	<string id="GHIhGrrr1RXk" text="Log Handled Constructions to Chat" />
+	<string id="GHIa4NuQDM30" text="Displays a text log of building progress in the chat box." />
+	<string id="GHIjHuLKGJmf" text="Governor Change Notifications" />
+	<string id="GHIKdCkmjg0g" text="Displays a text of log of governor changes in the chat box." />
+	<string id="GHIqvxgCMEcQ" text="Boost Constructions" />
+	<string id="GHIEZGn4Lg1B" text="Enable this to configure town/castle construction boosts from reserve." />
+	<string id="GHIsWfNnMXRb" text="Enables construction boost configurations for AI clan settlements." />
+	<string id="GHIs4VCo8rBG" text="Boost Multiplier" />
+	<string id="GHIRD452SZAb" text="Town/castle boost multiplier. (Boost cost * boost multiplier gives boost amount)" />
+	<string id="GHIjLKzHWzza" text="Town Boost Cost" />
+	<string id="GHIIw9VnOeXD" text="Amount of daily gold to be used to boost constructions for towns." />
+	<string id="GHI9U6lPriqU" text="Base Town Boost Bonus" />
+	<string id="GHIXS4Wqf3bA" text="Minimum town construction boost amount." />
+	<string id="GHI532DP4Tua" text="Castle Boost Cost" />
+	<string id="GHIi2DNhPQns" text="Amount of daily gold to be used to boost constructions for castles." />
+	<string id="GHIFHjuzL4R9" text="Base Castle Boost Bonus" />
+	<string id="GHIu9G6gHHiE" text="Minimum castle construction boost amount." />
+  </strings>
+</base>

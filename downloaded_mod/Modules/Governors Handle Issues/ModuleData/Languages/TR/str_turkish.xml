@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Türkçe" />
+  </tags>
+  <strings>
+	<string id="GHIqXB72vzBu" text="{GOVERNOR}, yerleşke şu anda kuşatma altında olduğundan {PLACE_NAME}'{.de} {NOTABLE_NAME}'{.nin} {QUEST_NAME} sorununu çözemiyor." />
+	<string id="GHItxurJeNzG" text="{GOVERNOR}, köy yağmalandığı için şu anda {PLACE_NAME}'{.de} {NOTABLE_NAME}'{.nin} {QUEST_NAME} sorununu çözemiyor." />
+	<string id="GHItZFukPZRB" text="{GOVERNOR}, bizzat ilgilenmen gerektiği için {PLACE_NAME}'{.de} {NOTABLE_NAME}'{.nin} {QUEST_NAME} sorununda yardımını istiyor." />
+	<string id="GHImPQyIAmzX" text="{GOVERNOR}, gerekli becerilere sahip olmadığı için {PLACE_NAME}'{.de} {NOTABLE_NAME}'{.nin} {QUEST_NAME} sorununu çözemedi." />
+	<string id="GHIrKbsl00c6" text="{GOVERNOR}, garnizonda yeterli asker olmadığı için {PLACE_NAME}'{.de} {NOTABLE_NAME}'{.nin} {QUEST_NAME} sorununu çözemedi. (Garnizonda {TROOPS} asker var ama {NEEDED_TROOPS} asker gerekiyor.)" />
+	<string id="GHI58QIAZ8fp" text="{GOVERNOR}, {PLACE_NAME}'{.de} {NOTABLE_NAME}'{.nin} {QUEST_NAME} sorununu {?SUCCEEDED}çözdü{?}çözmeyi başaramadı{\?}. Görev için gönderdiği{?CASUALTIES} {TOTAL_TROOPS} askerden {SURVIVORS} tanesi{?} {SURVIVORS} askerin tamamı{\?} geri dönmeyi başardı{?WOUNDED}, ancak görev sırasında {WOUNDED_COUNT} asker yaralandı{?}{\?}." />   
+	<string id="GHIgE5wq5k0L" text="Görevin başarı şansı %{SUCCESS} idi." />
+	<string id="GHIxupEQh3AF" text="{GOVERNOR}, {PLACE_NAME}'{.de} {NOTABLE_NAME}'{.nin} {QUEST_NAME} sorununu çözdü." />
+	<string id="GHIu6Fagiibl" text="{GOVERNOR}, {PLACE_NAME}'{.de}k{.i} sorunları çözdü." />
+	<string id="GHIUeMIrohy9" text="Genel Ayarlar" />
+	<string id="GHIdAFDIGyUg" text="Çözülen Sorunları Göster" />
+	<string id="GHIwQcXz9OMZ" text="Sohbet satırında çözülen sorunlarla ilgili bilgilerin görüntülenmesini sağlar." />
+	<string id="GHIu479VJcyI" text="Kabul Edilen Görevleri Otomatik Çöz" />
+	<string id="GHIuH3h5b1sU" text="Etkinleştirilirse valiler oyuncunun çözmeyi kabul ettiği sorunları da çözer." />
+	<string id="GHIzGRrUupd8" text="Yapay Zeka Valiler Sorunları Çözer" />
+	<string id="GHIpUpFzMN0l" text="Etkinleştirilirse burada yapılan tüm ayarlamalar yapay zeka için de geçerli olur. Oyuncu en az bir yerleşkeye sahip olana kadar yapay zeka için hiçbir sorun çözülmez." />
+	<string id="GHI2JjOX08wI" text="Hata Ayıklama Modu" />
+	<string id="GHIHYi41UEnF" text="Etkinleştirilirse istisnaları ve benzerlerini günlüğe kaydeder." />
+	<string id="GHI5QP2RLzPJ" text="Sorun Çözme Modu" />
+	<string id="GHImdRGfdvFj" text="Bildirimler" />
+	<string id="GHIGFA2IlBo0" text="Özellik Tecrübe Kazanımı" />
+	<string id="GHI3iLmG2XPs" text="Otomatik sorun çözmenin yanı sıra görev ödüllerini de etkinleştirir." />
+	<string id="GHI1pyFWwGZR" text="Vali Beceri Kontrolü" />
+	<string id="GHIr4tLFUhJn" text="Etkinleştirilirse valilerin görevin gerektirdiği beceri kontrolünden geçmesini zorunlu kılar. Elle kabul edilen görevlerdeki “asker gönder” beceri gereksinimleriyle aynıdır." />
+	<string id="GHI4ffYUrKEq" text="Görevler Başarısız Olabilir" />
+	<string id="GHIiZX7n2BYI" text="Etkinleştirilirse valiler tarafından sorunları çözmek için kabul edilen görevler başarısız olabilir. Başarısızlık şansı “asker gönder” başarısızlık şansıyla aynıdır. Valinin, sorunun gerektirdiği becerisi ne kadar yüksek olursa başarısızlık şansı o kadar azalır." />
+	<string id="GHIcxsjMfspO" text="Askerler Öldürülebilir" /> 
+	<string id="GHI30miU3Hwy" text="Etkinleştirilirse garnizon askerleri başarılı olsalar bile görevlerde öldürülebilir." />
+	<string id="GHIDJSDN7P6B" text="Valiler Tecrübe Kazanır" />
+	<string id="GHIDEqrred0D" text="Etkinleştirilirse valiler başarılı görevlerden ve inşaatlardan tecrübe kazanır. Görevin gerektirdiği becerilerinden biri gelişir. Eğer görevin gerektirdiği bir beceri yoksa Cazibe becerisi gelişir." />
+	<string id="GHIGx5MU8sMp" text="Askerler Tecrübe Kazanır" />
+	<string id="GHIcTkPHTXRW" text="Etkinleştirilirse garnizon askerleri başarılı görevlerden tecrübe kazanır." />
+	<string id="GHIvXEA4CFfM" text="Başarı Ödülleri" />
+	<string id="GHIqK0M3jy8Q" text="Ödüller arasında ilişki kazanımları, soyluların nüfuz kazanımları/kayıpları, yerleşke refahı, göreve özgü ek beceri, nam ve eşya ödülleri yer alır." />
+	<string id="GHIRck8dwJnq" text="Başarısızlık Sonuçları" />
+	<string id="GHIfPWwEpY2q" text="Başarısızlığın sonucu genellikle başarı durumunda verilen ödülün cezasını almaktır." />
+	<string id="GHIgJx1Xh3Bv" text="Yoldaşların Çözemediği Sorunları Otomatik Çöz" />
+	<string id="GHI9IssGwMMP" text="Etkinleştirilirse yoldaşın çözme şansı olmayan görevler eski modda otomatik olarak çözülür. (ödül/ceza verilmez)" />
+	<string id="GHI71ITDpfOn" text="Devre Dışı Bırakılan Sorun Türlerini Otomatik Çöz" />
+	<string id="GHIgCG1X34SC" text="Etkinleştirilirse aşağıda devre dışı bırakılmış sorun türleri eski modda otomatik olarak çözülür. (ödül/ceza verilmez)" />
+	<string id="GHIbcNlkUmhJ" text="Altın Ödülleri" />
+	<string id="GHIDXHQUxlVG" text="Zorluk Ölçeklendirmesi" />
+	<string id="GHIhmENhU2un" text="İlişki Ödülleri" />
+	<string id="GHIsHK8a1F6M" text="Görevi vali tamamlarsa normalde kazanılan ilişkinin yüzde kaçının kazanılacağı. Not: Bu ölçeklendirme, özelliklerden alınabilecek bonuslardan önce uygulanır." />
+	<string id="GHIG2pIBXMaA" text="Nam Ödülleri" />
+	<string id="GHIil8Cu134V" text="Görevi vali tamamlarsa normalde kazanılan namın yüzde kaçının kazanılacağı." />
+	<string id="GHI3BHKZKiZU" text="Görev Kayıpları" />
+	<string id="GHI9WrjPBqgq" text="Görevlerde normalde verilen kayıpların yüzde kaçının verileceği." />
+	<string id="GHI3pQUGjAil" text="Gerekli Vali Becerileri" />
+	<string id="GHIRSPmstMc1" text="Vali beceri denetimi etkinse, normalde gereken minimum beceri seviyesinin yüzde kaçının gerekeceği." />
+	<string id="GHIpT79tUD53" text="Sığınakları Ortadan Kaldır" />
+	<string id="GHI8JUMwZrxA" text="Sığınak yok etmeyi içeren görevleri başarıyla tamamladıktan sonra sığınakları haritadan kaldırır." />
+	<string id="GHI0YLQYFHLG" text="Görevi vali tamamlarsa normalde ödül olarak kazanılan altının yüzde kaçının kazanılacağı." />
+	<string id="GHILAccWe5MI" text="Sorun Üretme" />
+	<string id="GHIAnp4g5fcv" text="Sorun Bekleme Süresi" />
+	<string id="GHICXddKOHEv" text="Aynı sorunun tekrar ortaya çıkması için geçmesi gereken minimum gün sayısı." />
+	<string id="GHIKyyuW228J" text="0 Gün" />
+	<string id="GHIWPIJC1J4s" text="Sorun Üretme Sıklığı" />
+	<string id="GHIjyh5Z9aMT" text="Valiler sorunları hızlı bir şekilde çözdüğü için, valiye sürekli yeni görev verilir. Bu durumu dengelemek için bu ayar kullanılabilir. Oyunun normal hızda sorun üretmeye devam etmesi isteniyorsa %100 olarak ayarlanabilir. Yalnızca sorunları valilerin çözdüğü yerleşkeleri etkiler." />
+	<string id="GHIdUh1RP2Gv" text="Bildirim Sıklığı" />
+	<string id="GHInyWe06a5K" text="Vali herhangi bir nedenle bir görevde yardıma ihtiyaç duyarsa oyunucunun hangi sıklıkla bilgilendirileceği." />
+	<string id="GHIp7XtVivMp" text="Altın Bildirimleri" />
+	<string id="GHIxdzeucQPR" text="İlişki Değişikliği Bildirimleri" />
+	<string id="GHIxsABlmbFD" text="Etkinleştirilirse soylularla ilişki değişikliği bildirimleri görüntülenir." />
+	<string id="GHIcv9nKbfHS" text="Nam Bildirimleri" />
+	<string id="GHIeA4BEJfOm" text="Nam kazanımı bildirimlerini görüntüler." />
+	<string id="GHIuVjN7o09D" text="Etkinleştirilirse, görevden ödül olarak altın kazanılırsa bildirim gösterilir. (İki türlü de altın kazanılır.)" />
+	<string id="GHIwC8HCBkSm" text="Başarı Şansını Göster" />
+	<string id="GHI03jc6oIWt" text="Etkinleştirilirse görevler için başarı şansı gösterilir." />
+	<string id="GHIj7Dcf1bOp" text="Beceri Tecrübe Kazanımını Etkinleştir" />
+	<string id="GHIG4KuhfdiD" text="Etkinleştirilirse vali tarafından tamamlanan görevlerde özellik tecrübesi kazanımına izin verir." />
+	<string id="GHI1pogdf6jp" text="Özellik Tecrübesini Oyuncuya Ver" />
+	<string id="GHIvPAe9NKfn" text="Etkinleştirilirse özellik tecrübesi vali yerine oyuncuya verilir." />
+	<string id="GHIHbzsBXDe1" text="Merhamet Yaması" />
+	<string id="GHIwkURvakkC" text="“Toprak Sahibinin Ortak Alanlara İhtiyacı Var” görevi başarıyla tamamlanırsa -20 Merhamet verir. Merhameti arttıran başka bir görev olmadığı için bu görevden devamlı Merhamet kaybedilir. Bu yama ile bu sorun ortadan kaldırılır. (Yalnızca vali tarafından tamamlanan görevi etkiler)." />
+	<string id="GHIRr7ysgTpW" text="Vali Tarafından Çözülecek Sorunlar" />
+	<string id="GHIpOmZYyBEw" text="Vali tarafından çözülmesini istediğin sorunları işaretle." />
+	<string id="GHIq6ixaP5Rg" text="Zanaatçılar Ürünlerini Satamaz" />
+	<string id="GHIWSBCr84ED" text="Fazla Fiyatlandırılmış Hammaddeler" />
+	<string id="GHIPcpSKWxCO" text="Bahis Dolandırıcılığı" />
+	<string id="GHIUrmBVvAz3" text="Ödül Avcıları Tarafından Ele Geçirilenler" />
+	<string id="GHIGHgmQnML9" text="Kervan Pususu" />
+	<string id="GHI49ciDdcL7" text="Tüccar Kervanına Eşlik Et" />
+	<string id="GHIZUmxsoOFY" text="Kaçakların Haraç Kesmesi" />
+	<string id="GHIWu05SJNPb" text="Çete Liderinin Askerlere İhtiyacı Var" />
+	<string id="GHI4qOEPxplY" text="Çete Lideri Çalıntı Malları Satması Gerekiyor" />
+	<string id="GHIkcjNNaHoL" text="Çete Liderinin Silahlara İhtiyacı Var" />
+	<string id="GHIEibMN2q8c" text="Köy Büyüğünün Tahıl Tohumuna İhtiyacı Var" />
+	<string id="GHIOdn2xQzZj" text="Köy Büyüğünün Sürüyü Götürecek Birine İhtiyacı Var" />
+	<string id="GHIPyjSMzoSE" text="Köyün Yük Hayvanlarına İhtiyacı Var" />
+	<string id="GHI8mwNdnoov" text="Belalılar Birliği" />
+	<string id="GHIbMZaTqmNh" text="Toprak Sahibinin Ortak Alanlara İhtiyacı Var" />
+	<string id="GHINmN8W2Xa1" text="Toprak Sahibinin Ağır İşçilere İhtiyacı Var" />
+	<string id="GHIK89cuc3iS" text="Ticaret Sanatı" />
+	<string id="GHIIXdSaj12A" text="Eşraf İçin Askerleri Eğit" />
+	<string id="GHIMu1uNcFsu" text="Kaçak Avcılar Ordusu" />
+	<string id="GHIF5aN52deg" text="Eşkiyalar Konusunda Yardıma İhtiyacı Var" />
+	<string id="GHIEqLMw2KrD" text="Yakınlardaki Haydut Üssü" />
+	<string id="GHIS9fwEXGsj" text="Köyün Aletlere İhtiyacı Var" />
+	<string id="GHIYvfGyckFS" text="Kan Davası" />
+	<string id="GHIDrM1dOUtz" text="Eşraf, Kızının Bulunmasını İstiyor" />
+	<string id="GHIpQESyMCGg" text="Rakip Çete Yerleşiyor" />
+	<string id="GHIOyEmgGOLL" text="Han Ve Dışarı" />
+	<string id="GHI9RkfnmYId" text="Aramızdaki Casus" />
+	<string id="GHIm28IEXbOk" text="Zenginleri Tuzağa Düşür" />
+	<string id="GHIHpAtnMLuf" text="Köyün Üretim Malzemelerine İhtiyacı Var" />
+	<string id="GHI5bpHA7BLS" text="{VALUE} {TRAIT} puanı {?GAINLOSS}kazandın{?}kaybettin{\?}. ({OLD} -> {NEW})" />
+	<string id="GHIUz2Vc1sq5" text="{CLAN}'{.n}{.den} {GOVERNOR} {VALUE} {TRAIT} puanı {?GAINLOSS}kazandı{?}kaybetti{\?} ({OLD} -> {NEW})." />
+	<string id="GHIZFpSHMBwe" text="Özellik Puanı Bildirimleri" />
+	<string id="GHIcVHxuUBf4" text="Özellik puanı bildirimlerini etkinleştir." />
+	<string id="GHI7wlppwvGp" text="Özellik Puanı Ödülleri" />
+	<string id="GHIjParhXtfv" text="Görevlerde normalde verilen özellik puanının yüzde kaçının verileceği." />
+	<string id="GHItLdq5CMbO" text="Negatif Puanı Engelle" />
+	<string id="GHI5ERH9AAjv" text="Etkinleştirilirse negatif özellik puanları engellenir. (Özellik puanı değişmez.)" />
+	<string id="GHIVvQzYntHq" text="{VALUE} {TRAIT} puanı kaybetmen önlendi." />
+	<string id="GHIcoP7xnKfR" text="{CLAN}'{.n}{.den} {GOVERNOR}'{.n}{.in} {VALUE} {TRAIT} puanı kaybetmesi önlendi." />
+	<string id="GHIOue5FjUIl" text="{CLAN}'{.n}{.den} {GOVERNOR} 1 {TRAIT} seviyesi {?UPDOWN}kazandı{?}kaybetti{\}. ({OLD1} -> {NEW1})" />
+	<string id="GHIRlPesRPMM" text="{ISSUE} sorunu çözülürken {?ISVILLAGE}{?}{SETTLEMENT} yakınlarında{\?} bir sığınak{?PARTIES} ve {COUNT} haydut birliği{?PLURAL}{?}{\?}{?}{\?} imha edildi." />
+	<string id="GHIkJmliP3sz" text="{GOLD2}{GOLD_ICON} {SETTLEMENT}'{.n}{.e} gönderildi." />
+	<string id="GHI4YK0q6PCL" text="{GOLD}{GOLD_ICON} {SETTLEMENT} rezervine eklendi." />
+	<string id="GHIU83w9DHdv" text="{GOLD}{GOLD_ICON} vali değişimi üzerine {SETTLEMENT} rezervine eklendi." />
+	<string id="GHIKcYluJuhF" text="{COUNT} haydut, {PARTY} tarafından tutsak alındı.{?PLURAL}{?}{\?}" />
+	<string id="GHI10lo1YoQN" text="{GOV}, {SURVIVOR}'{.i} tutsaklıktan kurtardı ve {?MALEFEMALE}{?}{\?} {SURVIVOR} ile ilişkisi {RELATION} arttı." />
+	<string id="GHIwZTAeL34L" text="{SURVIVOR}, {GOV} tarafından tutsak alındı ve {TOWN}{.n}{.e.} gönderildi." />
+	<string id="GHIXAj6EpYMz" text="{SETTLEMENT}'{.n}{.de} vali değişti. ({OLDGOV} -> {NEWGOV})" />
+	<string id="GHIcpWamS8uw" text="{SETTLEMENT}'{.n}{.e} yeni vali atandı. ({NEWGOV})" />
+	<string id="GHI50gPtnnwn" text="{SETTLEMENT}'{.n}{.de} vali görevden ayrıldı. ({OLDGOV})" />
+	<string id="GHIJ1tNz75YJ" text="- Yeni vali inşaatlarla ilgilenmeye başladı." />
+	<string id="GHIpWCWors5M" text="{SETTLEMENT}'{.n}{.de} {BUILDING} {LEVEL}. seviyeye yükseltildi." />
+	<string id="GHIrhulSKatb" text="{SETTLEMENT}'{.n}{.de} binaların hepsi son seviye." />
+	<string id="GHIZkr7ugpBc" text="{SETTLEMENT}'{.n}{.de} {NAME} {GOV} tarafından sıraya alındı. Maliyet: {COST}{GOLD_ICON}" />
+	<string id="GHIqlExnAON7" text="Vali İnşaatlarla İlgilenir" />
+	<string id="GHIrjtYw1cj1" text="Şehir ve kalelerde valilerin inşaatlarla ilgilenmeleri için bunu etkinleştir." />
+	<string id="GHIvHB1OYQdj" text="Yapay Zekaya Uygula" />
+	<string id="GHIXRiMuPh1C" text="Etkinleştirilirse yapay zeka valiler de inşaatlarla ilgilenir." />
+	<string id="GHIiqPDj2YGq" text="Günlük İhtimal" />
+	<string id="GHIfUjg3h2Xi" text="Valilerin inşaatları günlük sıraya alma ihtimali." />
+	<string id="GHInZyyUaCwv" text="Vali Değişiminde İhtimal" />
+	<string id="GHIxN7SKqY3y" text="Vali değişimi üzerine yeni valilerin inşaatları sıraya alma ihtimali." />
+	<string id="GHIris2xk5b9" text="Bina Seviyesi Yükseldiğinde İhtimal" />
+	<string id="GHIf7D9CtPHZ" text="Yerleşkede bir binanın seviyesi yükseldiğinde başka bir binanın sıraya alınma ihtimali." />
+	<string id="GHIpEgZ2PaXZ" text="Rezervlere altın ekle" />
+	<string id="GHIE2vLttKkt" text="Etkinleştirilirse klan liderleri şehir/kale rezervine altın gönderebilir." />
+	<string id="GHIY3YUzWtI3" text="Taban Altın Miktarı" />
+	<string id="GHIMj4IBzaJp" text="Klan liderleri tarafından rezerve eklenecek taban altın miktarı. (Miktar, klanın seviyesine de bağlıdır)" />
+	<string id="GHIU90Ulahxq" text="Haftalık İhtimal" />
+	<string id="GHIP3PG8lO6j" text="Klan liderlerinin rezervlere haftalık altın ekleme ihtimali." />
+	<string id="GHIFTvL31C2v" text="Vali değişimi üzerine klan liderlerinin rezervlere altın ekleme ihtimali." />
+	<string id="GHIhGrrr1RXk" text="İnşaat Bildirimlerini Göster" />
+	<string id="GHIa4NuQDM30" text="Sohbet satırında inşaat projeleriyle ilgili bilgilerin görüntülenmesini sağlar." />
+	<string id="GHIjHuLKGJmf" text="Vali Değişiklik Bildirimi" />
+	<string id="GHIKdCkmjg0g" text="Valiler değiştiğinde bildirim görüntülenir." />
+	<string id="GHIqvxgCMEcQ" text="İnşaatları Hızlandır" />
+	<string id="GHIEZGn4Lg1B" text="Rezerve altınlarla inşaatları hızlandırma ayarlarına erişmek için etkinleştir." />
+	<string id="GHIsWfNnMXRb" text="Yapay zeka yerleşkeler için inşaat hızlandırma ayarlarını etkinleştirir." />
+	<string id="GHIs4VCo8rBG" text="Hızlandırma Katsayısı" />
+	<string id="GHIRD452SZAb" text="Şehir/kale inşaat hızlandırma katsayısı. (Hızlandırma maliyeti * Katsayı = Hızlandırma miktarı)" />
+	<string id="GHIjLKzHWzza" text="Şehir Hızlandırma Maliyeti" />
+	<string id="GHIIw9VnOeXD" text="Şehir inşaatlarını hızlandırmak için günlük kullanılacak altın miktarı." />
+	<string id="GHI9U6lPriqU" text="Şehirler İçin Taban Hızlandırma" />
+	<string id="GHIXS4Wqf3bA" text="Şehir inşaatları için minimum hızlandırma miktarı." />
+	<string id="GHI532DP4Tua" text="Kale Hızlandırma Maliyeti" />
+	<string id="GHIi2DNhPQns" text="Kale inşaatlarını hızlandırmak için günlük kullanılacak altın miktarı." />
+	<string id="GHIFHjuzL4R9" text="Kaleler İçin Taban Hızlandırma" />
+	<string id="GHIu9G6gHHiE" text="Kale inşaatları için minimum hızlandırma miktarı." />
+  </strings>
+</base>

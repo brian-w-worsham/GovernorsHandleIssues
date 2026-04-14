@@ -1,0 +1,29 @@
+﻿<Module>
+  <Name value="Governors Handle Issues"/>
+  <Id value="GovernorsHandleIssues"/>
+  <Version value="v1.3.13.16"/>
+  <SingleplayerModule value="true"/>
+  <MultiplayerModule value="false"/>
+  <DependedModules>
+    <DependedModule Id="Native" DependentVersion="v1.3.0" Optional="false"/>
+    <DependedModule Id="SandBoxCore" DependentVersion="v1.3.0" Optional="false"/>
+    <DependedModule Id="Sandbox" DependentVersion="v1.3.0" Optional="false"/>
+    <DependedModule Id="StoryMode" DependentVersion="v1.3.0" Optional="false"/>
+	<DependedModule Id="Bannerlord.Harmony" DependentVersion="v2.2.2"/>
+    <DependedModule Id="Bannerlord.ButterLib" DependentVersion="v2.10.2"/>
+    <DependedModule Id="Bannerlord.MBOptionScreen" DependentVersion="v2.0.0" Optional="true"/>
+  </DependedModules>
+  <ModuleType value="Community" />
+  <SubModules>
+    <SubModule>
+      <Name value="GovernorsHandleIssues"/>
+      <DLLName value="GovernorsHandleIssues.dll"/>
+      <SubModuleClassType value="GovernorsHandleIssues.SubModule"/>
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+  <Xmls/>
+</Module>
